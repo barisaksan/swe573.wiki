@@ -25,29 +25,29 @@
 
 ## Use Cases:
 ### Mobile user use cases:
-Create user account
-Create new issue
-Attach photo to issue
-Add comment to issue
-Rank issue
-Add location to issue
-Tag issue
-Mark issue as fixed
-Follow issue
-Share issue
-See accessibility docs
-Search issues
-See list of issues
-Select issue from list
-See main page
+* Create user account
+* Create new issue
+* Attach photo to issue
+* Add comment to issue
+* Rank issue
+* Add location to issue
+* Tag issue
+* Mark issue as fixed
+* Follow issue
+* Share issue
+* See accessibility docs
+* Search issues
+* See list of issues
+* Select issue from list
+* See main page
 
 ### Server use cases:
-Share top issues daily
+* Share top issues daily
 
 ### App use cases:
-Notify user of nearby issue
-Notify user of update in followed issue
-Suggest user possible tags for issue
+* Notify user of nearby issue
+* Notify user of update in followed issue
+* Suggest user possible tags for issue
 
 ## Sample flow (new issue):
 Login -> See main page -> Create new issue -> Attach photo to issue -> Add comment to issue -> Tag issue -> Add location to issue -> Share issue
