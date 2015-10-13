@@ -10,8 +10,8 @@
 7. The user should be able to report a new accessibility issue via app
 8. The user shall be able to tag issues with hashtags and accessibility classifications available in the app
 9. The app should provide most common accessibility issues as possible tags and start with the below list:
-* kaldirim rampasi
-* zeminde seviye farkliliklari
+*kaldirim rampasi
+*zeminde seviye farkliliklari
 * izgara ve bosluklar
 * engeller ve cikintilar
 * yuzey kaplamasi
