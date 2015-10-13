@@ -9,24 +9,7 @@
 6. The user shall have a main page of recent issues and followed issues
 7. The user should be able to report a new accessibility issue via app
 8. The user shall be able to tag issues with hashtags and accessibility classifications available in the app
-9. The app should provide most common accessibility issues as possible tags and start with the below list:
-*kaldirim rampasi
-*zeminde seviye farkliliklari
-* izgara ve bosluklar
-* engeller ve cikintilar
-* yuzey kaplamasi
-* araba park yeri
-* otobus duraklari
-* sehir mobilyalari
-* bina girisleri ev rampalar
-* merdivenler
-* bina ici elemanlar
-* aydinlatma
-* renkler
-* iletisim araclari
-* anahtarlar ve prizler
-* yangin emniyeti
-* isaret ve tabelalar
+9. The app should provide most common accessibility issues as possible tags and start with a given list
 10. The user shall be able to take a photo from within the app and attach it to a issue.
 11. The user shall be able to attach an external photo to an issue
 12. The user shall be able to edit the location info of an issue
