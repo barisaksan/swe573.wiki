@@ -24,7 +24,7 @@
 1. Accessibility documentation shall be available via app
 
 ## Use Cases:
-Mobile user use cases:
+### Mobile user use cases:
 Create user account
 Create new issue
 Attach photo to issue
@@ -41,10 +41,10 @@ See list of issues
 Select issue from list
 See main page
 
-## Server use cases:
+### Server use cases:
 Share top issues daily
 
-## App use cases:
+### App use cases:
 Notify user of nearby issue
 Notify user of update in followed issue
 Suggest user possible tags for issue
