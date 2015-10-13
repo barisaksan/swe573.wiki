@@ -69,7 +69,7 @@ Suggest user possible tags for issue
 ## Sample flow (new issue):
 Login -> See main page -> Create new issue -> Attach photo to issue -> Add comment to issue -> Tag issue -> Add location to issue -> Share issue
 
-![create new accessibility issue](blob:https%3A//drive.google.com/06e67cd6-9247-42c9-a2ac-ad60f2eaf4ec)
+![create new accessibility issue](https://docs.google.com/uc?authuser=0&id=0B2bdwQCBx6QrWmlkbXhubklxUUU&export=download)
 
 ## Sample flow (marking an issue as fixed):
 Login -> See main page -> Search issue (nearby) -> See list of issue (search results) -> Select issue from list -> Attach photo (take new photo) -> Add comment (hey people, the problem is fixed!) -> Mark issue as fixed -> Share issue (yay!)
