@@ -57,5 +57,5 @@ Login -> See main page -> Create new issue -> Attach photo to issue -> Add comme
 ## Sample flow (marking an issue as fixed):
 Login -> See main page -> Search issue (nearby) -> See list of issue (search results) -> Select issue from list -> Attach photo (take new photo) -> Add comment (hey people, the problem is fixed!) -> Mark issue as fixed -> Share issue (yay!)
 
-## Sample flow (rank issue)
+## Sample flow (rank issue):
 Login -> See main page -> Search issue (tag=sidewalk, location=nearby) -> See list of issue -> Select issue from list -> Add comment (serious problem!) -> Rank issue(5 star) -> Follow issue
