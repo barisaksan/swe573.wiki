@@ -59,3 +59,5 @@ Login -> See main page -> Search issue (nearby) -> See list of issue (search res
 
 ## Sample flow (rank issue):
 Login -> See main page -> Search issue (tag=sidewalk, location=nearby) -> See list of issue -> Select issue from list -> Add comment (serious problem!) -> Rank issue(5 star) -> Follow issue
+
+![rank issue sequence diagram](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgUmFuayBJc3N1ZQoKVXNlci0-QXBwOiBTZWFyY2gAEwZzIChuZWFyYnkpCkFwcC0-U2VydmVyOiBHZXQAGgcKbm90ZSByaWdodCBvZiAAGQgAIwYgZm9ybXMgYSBsaXMAGgVpAC4GAEEGAGkHTAAODgBjBVVzAEAFaG93ABYJAGgHAIEcDWxlYwCBAQcAgQgXIERldGFpbABjQwBBDgCBGgsAWg4Agj0LAIJUCwCCLw0AgmwLAIJqDGhhcmUAgTgUAA0MAIIwCFR3aXR0AA4P&s=default)
