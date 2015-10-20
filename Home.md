@@ -1,4 +1,4 @@
-# Accessibility Issue Report App
+# Accessibility Violations Tracker
 
 ## Requirements:
 1. Application shall be available in Play Store
