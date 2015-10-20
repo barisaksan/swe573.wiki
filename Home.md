@@ -25,21 +25,15 @@
 
 ## Use Cases:
 ### Mobile user use cases:
-* Create user account
 * Create new issue
-* Attach photo to issue
-* Add comment to issue
+* Add comment and photo
 * Rank issue
-* Add location to issue
 * Tag issue
 * Mark issue as fixed
 * Follow issue
-* Share issue
 * See accessibility docs
 * Search issues
-* See list of issues
-* Select issue from list
-* See main page
+* Share issue
 
 ![user use case diagram](http://yuml.me/528d45a1.svg)
 
