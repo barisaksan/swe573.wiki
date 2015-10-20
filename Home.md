@@ -41,6 +41,8 @@
 * Select issue from list
 * See main page
 
+![user use case diagram](http://yuml.me/528d45a1.svg)
+
 ### Server use cases:
 * Share top issues daily
 
