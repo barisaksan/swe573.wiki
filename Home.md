@@ -49,7 +49,7 @@
 * Notify user of update in followed issue
 * Suggest user possible tags for issue
 
-## Sample flow (new issue):
+## Sample flow (create new issue):
 Login -> See main page -> Create new issue -> Attach photo to issue -> Add comment to issue -> Tag issue -> Add location to issue -> Share issue
 
 ![create new accessibility issue](https://docs.google.com/uc?authuser=0&id=0B2bdwQCBx6QrWmlkbXhubklxUUU&export=download)
