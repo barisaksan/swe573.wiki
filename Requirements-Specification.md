@@ -20,9 +20,9 @@
 1. The user shall receive notifications of nearby violations
 1. The user shall be able to access Accessibility documentation via app
 1. The following accessibility types shall be available in the app:
-  1. kaldirim rampalari
-  1. zeminde seviye farkliliklari
-  1. izgara ve bosluklar
+ 1. kaldirim rampalari
+ 1. zeminde seviye farkliliklari
+ 1. izgara ve bosluklar
    
 ### Violations Server Requirements
 1. The server should daily share top violation via twitter
