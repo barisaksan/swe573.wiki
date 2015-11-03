@@ -1,4 +1,5 @@
 ## Requirements:
+### Mobile Application Requirements
 1. Application shall be compliant to mobile app accessibility standards - https://developer.android.com/guide/topics/ui/accessibility/checklist.html
 1. User account creation shall be possible from the app
 1. User account shall be linked to twitter account
@@ -15,13 +16,22 @@
 1. The user shall be able to follow & mark any violation to follow notifications of that violation
 1. The user should be able to search and view violations based in violation location, tag, name, user and comments text
 1. The user shall be able to share any violation via twitter
-1. The server should daily share top violation via twitter
 1. The user shall be able to mark an violation as fixed
 1. The app shall notify user of nearby violations
 1. Accessibility documentation shall be available via app
 
+### Violations Server Requirements
+1. The server should daily share top violation via twitter
+1. The server should serve a public REST API for statistics purposes
+
+### Admin Interface Requirements
+1. Admin should be able to use a web interface
+1. Admin should be able to edit violations
+1. Admin should be able to delete violations
+1. Admin should be able to view statistics
+ 
 ## Use Cases:
-### Mobile user use cases:
+### Mobile Application User use cases:
 * Create new violation
 * Add comment and photo
 * Rank violation
@@ -31,16 +41,12 @@
 * See accessibility docs
 * Search violations
 * Share violation
-
+* See nearby violation notification
+* See followed violation updated notification
 ![user use case diagram](http://yuml.me/528d45a1.svg)
 
 ### Server use cases:
 * Share top violations daily
-
-### App use cases:
-* Notify user of nearby violation
-* Notify user of update in followed violation
-* Suggest user possible tags for violation
 
 ## Sample flow (create new violation):
 Login -> See main page -> Create new violation -> Attach photo to violation -> Add comment to violation -> Tag violation -> Add location to violation -> Share violation
