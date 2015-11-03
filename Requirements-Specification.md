@@ -1,4 +1,4 @@
-### Requirements:
+## Requirements:
 1. Application shall be available in Play Store
 2. Application shall be compliant to mobile app accessibility standards - https://developer.android.com/guide/topics/ui/accessibility/checklist.html
 3. User account creation shall be possible from the app
