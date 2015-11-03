@@ -1,7 +1,6 @@
 ## Requirements:
-1. Application shall be available in Play Store
-2. Application shall be compliant to mobile app accessibility standards - https://developer.android.com/guide/topics/ui/accessibility/checklist.html
-3. User account creation shall be possible from the app
+1. Application shall be compliant to mobile app accessibility standards - https://developer.android.com/guide/topics/ui/accessibility/checklist.html
+1. User account creation shall be possible from the app
 4. User account shall be linked to twitter account
 5. There shall be a list view of violations composed of small information from selectable violations
 6. The user shall have a main page of recent violations and followed violations
