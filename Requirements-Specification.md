@@ -7,6 +7,8 @@
 1. The user shall have a main page of recent violations and followed violations
 1. The user shall be able to report new accessibility violations from app
 1. Accessibility type, photo, location and description shall be mandatory in a new violation
+1. Selected accessibility type properties depending on the type shall be mandatory in a new violation (such as ramp angles)
+1. The user shall be able to calculate ramp angle from the app
 1. The user shall be able to add and edit tags of violations
 1. The user shall be able to add and edit photos of violations
 1. The user shall be able to add and edit descriptions of violations
@@ -20,9 +22,24 @@
 1. The user shall receive notifications of nearby violations
 1. The user shall be able to access Accessibility documentation via app
 1. The following accessibility types shall be available in the app:
- 1. kaldirim rampalari
+ 1. rampalar
+ 1. merdivenler
+ 1. kapilar
+ 1. asansor
+ 1. koridorlar
  1. zeminde seviye farkliliklari
  1. izgara ve bosluklar
+ 1. engel ve cikintilar
+ 1. yuzey kaplamasi
+ 1. araba park yeri
+ 1. otobus duraklari
+ 1. sehir mobilyalari
+ 1. aydinlatma
+ 1. renkler
+ 1. iletisim araclari
+ 1. anahtar ve prizler
+ 1. yangin emniyeti
+ 1. isaret ve tabelalar
    
 ### Violations Server Requirements
 1. The server should daily share top violation via twitter
@@ -47,6 +64,7 @@
 * Share violation
 * See nearby violation notification
 * See followed violation updated notification
+* Calculate ramp angle
 ![user use case diagram](http://yuml.me/528d45a1.svg)
 
 ### Server use cases:
