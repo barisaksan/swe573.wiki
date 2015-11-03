@@ -1,23 +1,23 @@
 ## Requirements:
 1. Application shall be compliant to mobile app accessibility standards - https://developer.android.com/guide/topics/ui/accessibility/checklist.html
 1. User account creation shall be possible from the app
-4. User account shall be linked to twitter account
-5. There shall be a list view of violations composed of small information from selectable violations
-6. The user shall have a main page of recent violations and followed violations
-7. The user should be able to report a new accessibility violations via app
-8. The user shall be able to tag violations with hashtags and accessibility classifications available in the app
-9. The app should provide most common accessibility violations as possible tags and start with a given list
-10. The user shall be able to take a photo from within the app and attach it to a violations.
-11. The user shall be able to attach an external photo to an violations
-12. The user shall be able to edit the location info of an violations
-13. The user shall be able to add comments to any violations
-14. The user shall be able to vote any violations for importance - 1 to 5 star
-15. The user shall be able to follow & mark any violation to follow notifications of that violation
-16. The user should be able to search and view violations based in violation location, tag, name, user and comments text
-17. The user shall be able to share any violation via twitter
-18. The server should daily share top violation via twitter
-19. The user shall be able to mark an violation as fixed
-20. The app shall notify user of nearby violations
+1. User account shall be linked to twitter account
+1. There shall be a list view of violations composed of small information from selectable violations
+1. The user shall have a main page of recent violations and followed violations
+1. The user should be able to report a new accessibility violations via app
+1. The user shall be able to tag violations with hashtags and accessibility classifications available in the app
+1. The app should provide most common accessibility violations as possible tags and start with a given list
+1. The user shall be able to take a photo from within the app and attach it to a violations.
+1. The user shall be able to attach an external photo to an violations
+1. The user shall be able to edit the location info of an violations
+1. The user shall be able to add comments to any violations
+1. The user shall be able to vote any violations for importance - 1 to 5 star
+1. The user shall be able to follow & mark any violation to follow notifications of that violation
+1. The user should be able to search and view violations based in violation location, tag, name, user and comments text
+1. The user shall be able to share any violation via twitter
+1. The server should daily share top violation via twitter
+1. The user shall be able to mark an violation as fixed
+1. The app shall notify user of nearby violations
 1. Accessibility documentation shall be available via app
 
 ## Use Cases:
