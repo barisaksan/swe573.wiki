@@ -31,7 +31,7 @@
 1. Admin should be able to view statistics
  
 ## Use Cases:
-### Mobile Application User use cases:
+### Mobile App use cases:
 * Create new violation
 * Add comment and photo
 * Rank violation
@@ -47,6 +47,11 @@
 
 ### Server use cases:
 * Share top violations daily
+
+### Admin use cases:
+* Edit violation
+* Delete violation
+* See statistics
 
 ## Sample flow (create new violation):
 Login -> See main page -> Create new violation -> Attach photo to violation -> Add comment to violation -> Tag violation -> Add location to violation -> Share violation
