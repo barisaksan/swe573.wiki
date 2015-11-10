@@ -69,6 +69,8 @@
 
 ### Server use cases:
 * Share top violations daily
+* Share fixed violation
+* Notify users of issue updates
 
 ### Admin use cases:
 * Edit violation
