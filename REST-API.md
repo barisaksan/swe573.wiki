@@ -10,4 +10,4 @@
 * **PUT /users/:username** : update user details
 * **DELETE /users/:username** : delete user
 * **GET /statistics/:statistics_type** : get violation statistic in JSON format
-* **POST /users/username/:hashed_password** : login user
+* **POST /users/:username/:hashed_password** : login user
