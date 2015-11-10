@@ -74,18 +74,3 @@
 * Edit violation
 * Delete violation
 * See statistics
-
-## Sample flow (create new violation):
-Login -> See main page -> Create new violation -> Attach photo to violation -> Add comment to violation -> Tag violation -> Add location to violation -> Share violation
-
-![create new accessibility issue](https://docs.google.com/uc?authuser=0&id=0B2bdwQCBx6QrWmlkbXhubklxUUU&export=download)
-
-## Sample flow (marking an violation as fixed):
-Login -> See main page -> Search issue (nearby) -> See list of issue (search results) -> Select issue from list -> Attach photo (take new photo) -> Add comment (hey people, the problem is fixed!) -> Mark issue as fixed -> Share issue (yay!)
-
-![Mark Issue as Fixed Sequence Diagram](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgTWFyayBJc3N1ZSBhcyBGaXhlZAoKVXNlci0-QXBwOiBTZWFyY2gAHAZzIChteSBpAAYFKQpBcHAtPlNlcnZlcjogR2V0AB0HCm5vdGUgcmlnaHQgb2YgABkIACMGIGZvcm1zIGEgbGlzABoFAEcGCgBBBgBsB0wADg4AYwVVcwBABWhvdwAWCQBoBwCBHw1sZWMAgQEHAIEIFyBEZXRhaWwAY0MAQQ4AgRoLAFoOAIJACwCCVxQAgjgNAIMHBQCCfQYAgnYMaGFyZQCBQRQADQwAgjkIVHdpdHQADg8&s=default)
-
-## Sample flow (rank violation & get notification):
-Login -> See main page -> Search violation (tag=sidewalk, location=nearby) -> See list of violations -> Select violation from list -> Add comment (serious problem!) -> Rank violation(5 star) -> Follow violation -> Get notified of violation changes (violation is fixed!)
-
-![rank issue sequence diagram](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgUmFuayBJc3N1ZQoKVXNlci0-QXBwOiBTZWFyY2gAEwZzIChuZWFyYnkpCkFwcC0-U2VydmVyOiBHZXQAGgcKbm90ZSByaWdodCBvZiAAGQgAIwYgZm9ybXMgYSBsaXMAGgVpAC4GAEEGAGkHTAAODgBjBVVzAEAFaG93ABYJAGgHAIEcDWxlYwCBAQcAgQgXIERldGFpbABjQwBBDgCBGgsAWg4Agj0LAIJUCwCCLw0AgmwLAIJrC0ZvbGxvdwCBORQADQ0AgmkFbGVmAIJoBQCCIAZBZnRlciBzb21lIHRpbWUKT3RoZXIAFwUAgyYKTWFyAINkByBhcyBGaXhlZACCdw5Ob3RpZnkATQUAgnERABcFaWNhdGlvbg&s=default)
