@@ -1,32 +1,32 @@
-### client - single violation viewer
+##### client - single violation viewer
 expected duration: 4 hours
 actual duration: 6
 notes:
 related to which milestone: view violations
 related to which deliverable: first iteration / violation viewer app
 
-### client - violation list viewer
+##### client - violation list viewer
 expected duration: 4 hours
 actual duration: 6
 notes:
 related to which milestone: view violations
 related to which deliverable: first iteration / violation viewer app
 
-### server - user class
+##### server - user class
 expected duration: 4 hours
 actual duration: 1 
 notes:
 related to which milestone: view violations
 related to which deliverable: first iteration / violation viewer app
 
-### server - violation class
+##### server - violation class
 expected duration: 4 hours
 actual duration: 1
 notes:
 related to which milestone: view violations
 related to which deliverable: first iteration / violation viewer app
 
-### server - violation updater
+##### server - violation updater
 expected duration: 4 hours
 actual duration: 2
 notes: ongoing issue, belongs to next deliverable but related to the first one so partial dev done
