@@ -1,14 +1,13 @@
 ##### client - single violation viewer
 expected duration: 4 hours  
 actual duration: 6  
-notes:  
-related to which milestone: view violations  
+notes: took longer time than expected, Android specific problems take some time  related to which milestone: view violations  
 related to which deliverable: first iteration / violation viewer app  
 
 ##### client - violation list viewer  
 expected duration: 4 hours  
 actual duration: 6  
-notes:  
+notes: took longer time than expected, Android specific problems take some time  
 related to which milestone: view violations  
 related to which deliverable: first iteration / violation viewer app  
 
