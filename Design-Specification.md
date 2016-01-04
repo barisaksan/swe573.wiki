@@ -10,7 +10,7 @@
 
 ## Sequence Diagram - Report New Violation
 ![report new violation]
-https://raw.githubusercontent.com/barisaksan/swe573/master/diagrams/sequence_diagram_create_issue.png
+(https://raw.githubusercontent.com/barisaksan/swe573/master/diagrams/sequence_diagram_create_issue.png)
 
 ## Sequence Diagram - Marking Violation Fixed):
 Login -> See main page -> Search issue (nearby) -> See list of issue (search results) -> Select issue from list -> Attach photo (take new photo) -> Add comment (hey people, the problem is fixed!) -> Mark issue as fixed -> Share issue (yay!)
