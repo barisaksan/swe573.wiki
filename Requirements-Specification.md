@@ -22,24 +22,23 @@
 1. The user shall receive notifications of nearby violations
 1. The user shall be able to access Accessibility documentation via app
 1. The following accessibility types shall be available in the app:
- 1. rampalar
- 1. merdivenler
- 1. kapilar
- 1. asansor
- 1. koridorlar
- 1. zeminde seviye farkliliklari
- 1. izgara ve bosluklar
- 1. engel ve cikintilar
- 1. yuzey kaplamasi
- 1. araba park yeri
- 1. otobus duraklari
- 1. sehir mobilyalari
- 1. aydinlatma
- 1. renkler
- 1. iletisim araclari
- 1. anahtar ve prizler
- 1. yangin emniyeti
- 1. isaret ve tabelalar
+ 1. ramps
+ 1. stairs
+ 1. doors
+ 1. elevators
+ 1. corridors
+ 1. floor level differences
+ 1. grids and spaces in floor
+ 1. bumps
+ 1. car park
+ 1. bus stop
+ 1. urban furniture
+ 1. lighting
+ 1. colors
+ 1. communication tools
+ 1. electric switch and socket
+ 1. fire safety
+ 1. signs
    
 ### Violations Server Requirements
 1. The server should daily share top violation via twitter
