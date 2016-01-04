@@ -1,4 +1,4 @@
-# About
+# Introduction
 
 AccessibleCity Android App can be used to report accessibility violations in cities. The system has three main components: an Android application, a REST API handled by a Java based server and a object database powered by MongoDB.
 
