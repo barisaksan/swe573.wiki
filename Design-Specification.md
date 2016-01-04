@@ -11,6 +11,8 @@ The application is made of 3 main packages:
 
 ## Activity Diagram - Report New Violation
 
+The basic and must have functionality of the app is to create a new violation report. The below activity diagram explains which actions will be taken throughout a new violation creation.
+
 ![report new violation](https://raw.githubusercontent.com/barisaksan/swe573/master/diagrams/activity_diagram_report_violation.png)
 
 ## Sequence Diagram - Report New Violation
