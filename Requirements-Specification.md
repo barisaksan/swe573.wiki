@@ -70,7 +70,11 @@
 * Share fixed violation
 * Notify users of issue updates
 
+![server use case diagram](http://yuml.me/9b1f0630)
+
 ### Admin use cases:
 * Edit violation
 * Delete violation
 * See statistics
+
+![admın use case diagram](http://yuml.me/9b1f0630)
