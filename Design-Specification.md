@@ -2,6 +2,11 @@
 
 ## Package Diagram
 
+The application is made of 3 main packages:
+* Accessibility Violations Server
+* Accessibility Violations Mobile App
+* Accessibility Violations Admin Web App
+
 ![package diagram](https://raw.githubusercontent.com/barisaksan/swe573/master/diagrams/package_diagram.png)
 
 ## Activity Diagram - Report New Violation
