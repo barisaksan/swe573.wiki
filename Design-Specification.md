@@ -8,10 +8,6 @@
 
 ![report new violation](https://raw.githubusercontent.com/barisaksan/swe573/master/diagrams/activity_diagram_report_violation.png)
 
-## Sample flow (create new violation):
-Login -> See main page -> Create new violation -> Attach photo to violation -> Add comment to violation -> Tag violation -> Add location to violation -> Share violation
-![create new accessibility issue](https://docs.google.com/uc?authuser=0&id=0B2bdwQCBx6QrdFp5di1wUEpJS0E&export=download)
-
 ## Sample flow (marking an violation as fixed):
 Login -> See main page -> Search issue (nearby) -> See list of issue (search results) -> Select issue from list -> Attach photo (take new photo) -> Add comment (hey people, the problem is fixed!) -> Mark issue as fixed -> Share issue (yay!)
 
