@@ -1,6 +1,5 @@
 ## Requirements:
 ### Mobile Application Requirements
-1. Application shall be compliant to mobile app accessibility standards - https://developer.android.com/guide/topics/ui/accessibility/checklist.html
 1. User account creation shall be possible from the app
 1. User account shall be linked to twitter account
 1. There shall be a list view of violations
