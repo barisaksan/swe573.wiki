@@ -30,6 +30,6 @@ MongoDB server uses a config file to set these values:
 
 The database is at first empty and the database is filled by AccessibleCity application in time. If test data is needed, MongoDB can be use the .bson files stored in mongodb/dump/access path of the project and fill with demo data.
 
-## Usage
+# Usage
 
 While MongoDB and Tomcat server is configured and running and also the Android application is correctly configured, start the Android application AccessibleCity.
