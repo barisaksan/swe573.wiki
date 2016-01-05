@@ -29,6 +29,7 @@ MongoDB server uses a config file to set these values:
 * **logpath:** all logs go here
 
 The database is at first empty and the database is filled by AccessibleCity application in time. If test data is needed, MongoDB can be use the .bson files stored in mongodb/dump/access path of the project and fill with demo data.
+Use **mongorestore** command to restore demo data.
 
 # Usage
 
